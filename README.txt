@@ -1,0 +1,1 @@
+SIYA VIP — Vercel-ready static landing page\n\nExtract this ZIP and deploy the folder to Vercel. No build command or environment variables are needed.\n\nThree Telegram links and the supplied Adsterra script are included in index.html.\n
